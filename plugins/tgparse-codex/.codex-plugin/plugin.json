@@ -1,12 +1,12 @@
 {
   "name": "tgparse",
-  "version": "1.0.0",
-  "description": "Исследование соцсетей, расшифровка и скачивание видео, баланс и уникализация по явной просьбе.",
+  "version": "1.1.0",
+  "description": "Анализ соцсетей, история, расшифровки и скачивание видео. Уникализация по запросу из ссылки или исходника в кабинете.",
   "author": {
     "name": "TGParse",
     "url": "https://github.com/dvuro4ka"
   },
-  "homepage": "https://github.com/dvuro4ka/tgparse-plugin",
+  "homepage": "https://unik.bot/connect",
   "repository": "https://github.com/dvuro4ka/tgparse-plugin",
   "license": "MIT",
   "keywords": [
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "TGParse",
     "shortDescription": "Соцсети, видео и уникализация",
-    "longDescription": "Исследование соцсетей, расшифровка и скачивание видео, баланс и уникализация по явной просьбе.",
+    "longDescription": "Анализ соцсетей, история, расшифровки и скачивание видео. Уникализация по запросу из ссылки или исходника в кабинете.",
     "developerName": "TGParse",
     "category": "Productivity",
     "capabilities": [
@@ -29,7 +29,7 @@
       "Write",
       "Interactive"
     ],
-    "websiteURL": "https://github.com/dvuro4ka/tgparse-plugin",
+    "websiteURL": "https://unik.bot/connect",
     "privacyPolicyURL": "https://telegra.ph/POLITIKA-KONFIDENCIALNOSTI-07-24-157",
     "termsOfServiceURL": "https://telegra.ph/POLZOVATELSKOE-SOGLASHENIE-07-24-55",
     "brandColor": "#229ED9",
