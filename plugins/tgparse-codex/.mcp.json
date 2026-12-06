@@ -2,7 +2,7 @@
   "mcpServers": {
     "tgparse": {
       "type": "http",
-      "url": "https://tgparse-production.up.railway.app/mcp"
+      "url": "https://unik.bot/mcp"
     }
   }
 }

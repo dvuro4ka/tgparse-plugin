@@ -3,7 +3,7 @@
   "mcpServers": {
     "tgparse": {
       "type": "streamable-http",
-      "url": "https://tgparse-production.up.railway.app/mcp",
+      "url": "https://unik.bot/mcp",
       "extensions": {
         "com.openai": {
           "auth": {

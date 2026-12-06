@@ -3,12 +3,15 @@
 TGParse помогает исследовать публичные аккаунты соцсетей, сравнивать конкурентов,
 получать метрики публикаций и расшифровки роликов. Можно скачать видео Instagram,
 YouTube или TikTok, проверить тариф и баланс, а по явной просьбе — заказать
-уникализацию видео. Уникализация расходует баланс версий; цена и доступность
+уникализацию видео по ссылке или из своего исходника. Ассистент также может показать
+историю операций, сохранённые анализы, отслеживаемые аккаунты и шаблоны.
+Уникализация расходует баланс версий; цена и доступность
 проверяются перед заказом. Покупка проходит отдельно в боте или Mini App.
 
 Плагин содержит общий навык `social-research` и удалённое подключение к
-`https://tgparse-production.up.railway.app/mcp`. Локальный сервер не запускается.
-Вход выполняется через OAuth с подтверждением в Telegram; ключи не нужны.
+`https://unik.bot/mcp`. Подтвердите подключение в браузере, если вы уже вошли
+в кабинет unik.bot. Для входа с другого браузера следуйте подсказкам Telegram
+на странице согласия. [Инструкция](https://unik.bot/connect).
 
 ## Установка
 
@@ -19,9 +22,10 @@ Claude Code:
 /plugin install tgparse@tgparse
 ```
 
-В claude.ai, Claude Desktop и Cowork: Customize → Plugins → Add → Add marketplace,
-укажите `dvuro4ka/tgparse-plugin`, установите TGParse, затем подключите сервер
-на вкладке Connectors и подтвердите вход в Telegram.
+В claude.ai, Claude Desktop и Cowork откройте Plugins (в прежнем интерфейсе —
+Customize → Plugins), затем Add → Add marketplace. Укажите `dvuro4ka/tgparse-plugin`,
+установите TGParse и нажмите Connect в карточке плагина. Чтобы подключиться
+по URL, выберите Add custom connector, укажите `https://unik.bot/mcp` и метод OAuth.
 
 Codex 0.161.0:
 
@@ -31,7 +35,7 @@ codex plugin add tgparse@tgparse
 ```
 
 В ChatGPT: Plugins → + → Add custom MCP server, адрес сервера выше,
-OAuth → Create as a plugin; подтвердите вход в Telegram. Этот способ подключает
+OAuth → Create as a plugin; пройдите авторизацию. Этот способ подключает
 инструменты сервера. Общий навык из репозитория устанавливается через локальный
 маркетплейс в поддерживаемом ChatGPT desktop/Work; подробности — в
 [README репозитория](https://github.com/dvuro4ka/tgparse-plugin#readme).
