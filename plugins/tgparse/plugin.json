@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tgparse",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Анализ соцсетей, история, расшифровки и скачивание видео. Уникализация по запросу из ссылки или исходника в кабинете.",
   "author": {
     "name": "TGParse",
